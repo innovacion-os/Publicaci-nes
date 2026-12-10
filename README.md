@@ -1,2 +1,2 @@
-# Publicaci-nes
+# Publicaciones
 Registro de publicaciónes
